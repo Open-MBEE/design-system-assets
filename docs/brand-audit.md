@@ -2,8 +2,8 @@
 
 Inspected 2026-12-03. Sources:
 
-- [Supplied official guidelines](../openmbee/guidelines/OpenMBEE_brandguidelines.pdf),
-  four pages; [existing asset notes](../openmbee/README.md).
+- [Supplied official guidelines](../guidelines/OpenMBEE_brandguidelines.pdf),
+  four pages; [existing asset notes](../assets/logos/README.md).
 - [Main website](https://www.openmbee.org/) and its
   [stylesheet](https://www.openmbee.org/css/style.css).
 - [Workshop website](https://workshops.openmbee.org/) and its

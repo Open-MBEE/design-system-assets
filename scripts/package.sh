@@ -8,7 +8,8 @@ stage=$(mktemp -d)
 trap 'rm -rf "$stage"' EXIT
 name="openmbee-branding-$version"
 mkdir "$stage/$name"
-cp -R design-system openmbee examples docs README.md VERSION "$stage/$name/"
+cp -R design-system assets guidelines examples docs README.md CONTRIBUTING.md VERSION "$stage/$name/"
 tar -czf "dist/$name.tar.gz" -C "$stage" "$name"
-(cd "$stage" && zip -qr "$OLDPWD/dist/$name.zip" "$name")
+(cd "$stage" && zip -qr "$name.zip" "$name")
+mv "$stage/$name.zip" "dist/$name.zip"
 (cd dist && sha256sum "$name.tar.gz" "$name.zip" > "$name.sha256")

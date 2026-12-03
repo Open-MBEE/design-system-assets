@@ -3,19 +3,35 @@
 Shared brand assets, namespaced CSS, and plain HTML examples for static websites.
 No package installation, JavaScript, framework, or build step is required to use the styles.
 
-- [Official assets and logo rules](openmbee/README.md)
-- [Getting started](docs/getting-started.md)
-- [Components and accessibility](docs/components.md)
-- [Brand audit and contrast](docs/brand-audit.md)
-- [Releases and upgrades](docs/releases.md)
-- [Working examples](examples/index.html) (open locally in a browser)
+## Use this repository
+
+| You want to… | Start here |
+| --- | --- |
+| Find a logo, approved colors, or typography | [Brand assets and usage rules](assets/logos/README.md) |
+| Add the shared styles to a website | [Getting started](docs/getting-started.md) |
+| Choose component markup and variants | [Component reference](docs/components.md) |
+| Understand official values versus website choices | [Brand audit and contrast](docs/brand-audit.md) |
+| Change or extend the shared system | [Maintenance guide](docs/maintaining.md) |
+| Publish, upgrade, or roll back a version | [Release guide](docs/releases.md) |
+
+For a website, copy a specific release into your own static assets, load its CSS,
+and use the `openmbee-` classes. For logos alone, use the supplied artwork and follow
+the official guidelines; you do not need the CSS.
+
+Version 0.1.0 is prepared locally and has not been published by this work. Until a
+release is available, open [the HTML examples](examples/index.html) from a local
+checkout to evaluate the system. GitHub displays HTML source rather than a live demo.
 
 ## Repository
 
-`openmbee/` preserves the supplied guidelines and artwork. `design-system/` contains
+`assets/logos/` preserves the supplied artwork and usage notes; `guidelines/` holds
+the official brand PDF. `design-system/` contains
 portable CSS and licensed fonts. `examples/` loads those exact styles. `docs/`
-explains adoption and maintenance. Site navigation, generators, sponsorship data,
+explains adoption and maintenance. `scripts/` validates and packages the files.
+Site navigation, generators, sponsorship data,
 and Python helpers remain in consuming websites.
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for the contribution workflow.
 
 ## Development and validation
 

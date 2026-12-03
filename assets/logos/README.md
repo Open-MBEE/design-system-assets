@@ -1,17 +1,16 @@
 # OpenMBEE brand assets
 
 Designed by Robert Sheppard (Robert Sheppard Design Limited). Delivered 2026-11-01.
-The full guidelines are in [`guidelines/OpenMBEE_brandguidelines.pdf`](guidelines/OpenMBEE_brandguidelines.pdf).
+The full guidelines are in [`../../guidelines/OpenMBEE_brandguidelines.pdf`](../../guidelines/OpenMBEE_brandguidelines.pdf).
 
 ## Layout
 
-```
-openmbee/
-├── guidelines/   brand guidelines PDF
-└── logo/
-    ├── svg/      vector masters (use these where possible)
-    ├── png/      raster, RGB
-    └── jpg/      raster, RGB
+```text
+assets/logos/
+├── README.md    logo usage and official brand values
+├── svg/         vector masters (use these where possible)
+├── png/         raster, RGB
+└── jpg/         raster, RGB
 ```
 
 ## Logo variants

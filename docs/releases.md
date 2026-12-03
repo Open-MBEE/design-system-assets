@@ -6,6 +6,12 @@ Initial extracted system: official colors and ABeeZee Regular; supporting websit
 palette, spacing, buttons, panels, organization cards, resource links, labels, and
 a dark section variant. Existing supplied artwork remains unchanged.
 
+Before publication, the layout was simplified: `openmbee/logo/` moved to
+`assets/logos/` and `openmbee/guidelines/` moved to `guidelines/`. Consumers of the
+earlier checkout must update image and documentation paths; CSS/font paths are unchanged.
+
+See the [maintenance guide](maintaining.md) for implementation and review expectations.
+
 ## Maintainer release procedure
 
 1. Run `python3 scripts/check.py` and review examples in a browser.
