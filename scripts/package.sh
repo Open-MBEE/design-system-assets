@@ -8,7 +8,7 @@ stage=$(mktemp -d)
 trap 'rm -rf "$stage"' EXIT
 name="openmbee-branding-$version"
 mkdir "$stage/$name"
-cp -R design-system assets guidelines examples docs README.md CONTRIBUTING.md LICENSE VERSION "$stage/$name/"
+cp -R design-system assets guidelines examples docs README.md CONTRIBUTING.md DESIGN.md LICENSE VERSION "$stage/$name/"
 tar -czf "dist/$name.tar.gz" -C "$stage" "$name"
 (cd "$stage" && zip -qr "$name.zip" "$name")
 mv "$stage/$name.zip" "dist/$name.zip"

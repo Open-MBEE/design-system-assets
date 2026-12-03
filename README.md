@@ -3,11 +3,28 @@
 Shared brand assets, namespaced CSS, and plain HTML examples for static websites.
 No package installation, JavaScript, framework, or build step is required to use the styles.
 
+## Use with your coding agent
+
+Open your website repository in your coding agent, then copy and send this prompt:
+
+```text
+Apply the OpenMBEE design system to this website using
+https://github.com/Open-MBEE/design-system-assets.
+Read and follow docs/adopt-with-agent.md from that repository.
+Preserve this website's content and functionality.
+```
+
+The [agent adoption guide](docs/adopt-with-agent.md) covers inspecting the website,
+pinning a release or provisional commit, integrating shared styles, and verifying
+results. Your website's own instructions continue to apply. For design-system
+maintenance, use [AGENTS.md](AGENTS.md) and [CONTRIBUTING.md](CONTRIBUTING.md).
+
 ## Use this repository
 
 | You want to… | Start here |
 | --- | --- |
 | Find a logo, approved colors, or typography | [Brand assets and usage rules](assets/logos/README.md) |
+| Understand system principles and boundaries | [Design](DESIGN.md) |
 | Add the shared styles to a website | [Getting started](docs/getting-started.md) |
 | Choose component markup and variants | [Component reference](docs/components.md) |
 | Understand official values versus website choices | [Brand audit and contrast](docs/brand-audit.md) |
