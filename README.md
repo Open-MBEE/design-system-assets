@@ -1,5 +1,7 @@
 # OpenMBEE Brand & Design System
 
+<img src="assets/logos/png/openMBEE_logo_landscape.png" alt="OpenMBEE logo" width="440">
+
 Shared brand assets, namespaced CSS, and plain HTML examples for static websites.
 No package installation, JavaScript, framework, or build step is required to use the styles.
 
@@ -18,6 +20,26 @@ The [agent adoption guide](docs/adopt-with-agent.md) covers inspecting the websi
 pinning a release or provisional commit, integrating shared styles, and verifying
 results. Your website's own instructions continue to apply. For design-system
 maintenance, use [AGENTS.md](AGENTS.md) and [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## What it looks like
+
+Screenshots of the working examples using the shared CSS and bundled ABeeZee font.
+These show component demonstrations, not a complete website template.
+
+### Brand, typography, buttons, and panels
+
+[![OpenMBEE example with the primary logo, ABeeZee typography, cyan and outlined buttons, and panels](docs/images/foundations.png)](examples/index.html)
+
+### Organization cards
+
+[![Organization cards with cyan, violet, and neutral accents](docs/images/organizations.png)](examples/organizations.html)
+
+### Resource cards
+
+[![Two resource cards with category labels, descriptions, and descriptive links](docs/images/resources.png)](examples/resources.html)
+
+Open the linked HTML files from a local checkout to explore them; GitHub shows their
+source. See [screenshot maintenance notes](docs/images/README.md) when updating visuals.
 
 ## Use this repository
 
