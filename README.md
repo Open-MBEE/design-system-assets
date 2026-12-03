@@ -1,4 +1,4 @@
-# OpenMBEE branding
+# OpenMBEE Brand & Design System
 
 Shared brand assets, namespaced CSS, and plain HTML examples for static websites.
 No package installation, JavaScript, framework, or build step is required to use the styles.
@@ -48,5 +48,6 @@ No release has been published by this working tree.
 
 Brand artwork: Robert Sheppard Design Limited; see the existing asset README and PDF.
 The bundled ABeeZee font is covered by [SIL OFL 1.1](design-system/fonts/OFL.txt).
-No blanket license for the artwork or new CSS is asserted here; maintainers should
-establish distribution terms before public release. Font redistribution retains its OFL.
+The repository includes an [MIT license](LICENSE) for its software and documentation.
+Confirm distribution rights for supplied brand artwork before public release.
+Font redistribution retains its OFL.

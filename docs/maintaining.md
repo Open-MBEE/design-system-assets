@@ -78,6 +78,7 @@ from implementation choices; record the source of any newly supplied assets.
 Do not claim approval or testing that has not occurred.
 
 The [release guide](releases.md) covers versioning, publication, consumer upgrades,
-and rollback. Maintainers must establish CSS and artwork distribution terms before
-public release; the bundled font keeps its existing OFL license. After publication,
+and rollback. The repository includes an MIT license for software and documentation. Confirm
+distribution rights for supplied artwork before public release; the bundled font
+keeps its existing OFL license. After publication,
 update a real consumer to the exact release and verify it before expanding the library.

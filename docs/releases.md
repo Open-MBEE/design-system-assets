@@ -15,7 +15,8 @@ See the [maintenance guide](maintaining.md) for implementation and review expect
 ## Maintainer release procedure
 
 1. Run `python3 scripts/check.py` and review examples in a browser.
-2. Resolve repository licensing terms for CSS and artwork before distribution.
+2. Confirm distribution rights for supplied brand artwork; retain the repository MIT
+   license and font OFL in the archives.
 3. Set `VERSION`, update this changelog, and run `bash scripts/package.sh`.
 4. Review archive contents. Each contains CSS, fonts/OFL, assets/guidelines,
    examples and documentation under `openmbee-branding-VERSION/`.
